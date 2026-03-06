@@ -1,0 +1,205 @@
+body{
+font-family:Poppins;
+margin:0;
+background:linear-gradient(180deg,#ffe6f2,#fff0f6);
+overflow-x:hidden;
+transition:0.4s;
+}
+
+/* DARK MODE */
+
+.dark{
+background:#1e1e1e;
+color:white;
+}
+
+.dark .sidebar{
+background:#2b2b2b;
+}
+
+.dark .card,
+.dark .note,
+.dark .login-box{
+background:#333;
+color:white;
+}
+
+/* FLOWERS */
+
+.flowers{
+position:fixed;
+width:100%;
+height:100%;
+pointer-events:none;
+background-image:url("https://i.imgur.com/9QZ7Z6F.png");
+background-size:80px;
+animation:flowers 40s linear infinite;
+opacity:0.25;
+}
+
+@keyframes flowers{
+0%{background-position:0 0;}
+100%{background-position:0 1000px;}
+}
+
+/* LOGIN */
+
+.login-screen{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-box{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.login-box input{
+padding:10px;
+margin:10px;
+width:220px;
+border-radius:10px;
+border:1px solid pink;
+}
+
+/* DARK MODE BUTTON */
+
+.dark-toggle{
+position:fixed;
+top:15px;
+right:15px;
+background:#ff9ec7;
+border:none;
+padding:10px;
+border-radius:50%;
+cursor:pointer;
+font-size:18px;
+}
+
+/* LAYOUT */
+
+.container{
+display:flex;
+height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:260px;
+background:#ffd6e7;
+padding:20px;
+text-align:center;
+}
+
+/* CUTE BUTTONS */
+
+button{
+padding:10px;
+border:none;
+border-radius:12px;
+background:#ff9ec7;
+cursor:pointer;
+transition:0.3s;
+font-weight:600;
+}
+
+button:hover{
+background:#ff7fb4;
+transform:scale(1.05);
+}
+
+/* SIDEBAR BUTTONS */
+
+.sidebar button{
+width:100%;
+margin:6px 0;
+}
+
+/* PROFILE */
+
+.profile img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid white;
+}
+
+.logout-btn{
+background:#ff6fa5;
+}
+
+/* CONTENT */
+
+.content{
+flex:1;
+padding:30px;
+overflow-y:auto;
+}
+
+/* SECTIONS */
+
+.section{
+display:none;
+}
+
+.section.active{
+display:block;
+}
+
+/* NOTES */
+
+textarea{
+width:100%;
+height:120px;
+border-radius:12px;
+padding:10px;
+border:1px solid pink;
+}
+
+.note{
+background:white;
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+}
+
+.deleteNote{
+background:#ff6b81;
+color:white;
+border:none;
+padding:5px 10px;
+border-radius:8px;
+cursor:pointer;
+margin-top:5px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+margin-top:20px;
+}
+
+/* ARABIC */
+
+.arabic{
+font-family:'Amiri';
+font-size:24px;
+direction:rtl;
+margin-bottom:8px;
+}
+
+/* FILE INPUT */
+
+#uploadPic{
+display:none;
+}

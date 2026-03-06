@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Darlyn's Islamic Space 🌸</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Amiri&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- 🌸 NEW: DARK MODE BUTTON -->
+<button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+
+<!-- FLOWERS ANIMATION -->
+<div class="flowers"></div>
+
+<!-- LOGIN / SIGN UP SCREEN -->
+<div id="loginScreen" class="login-screen">
+
+<div class="login-box">
+
+<h2>Welcome to Islamic Space 💕</h2>
+
+<!-- 🌸 NEW: USERNAME INPUT -->
+<input type="text" id="usernameInput" placeholder="Username">
+
+<!-- UPDATED PASSWORD INPUT -->
+<input type="password" id="passwordInput" placeholder="Password">
+
+<!-- LOGIN BUTTON -->
+<button onclick="login()">Login 🌸</button>
+
+<!-- 🌸 NEW: SIGN UP BUTTON -->
+<button onclick="signup()">Sign Up 💗</button>
+
+<p id="loginError"></p>
+
+</div>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="mainSite">
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<div class="profile">
+
+<img id="profilePic" src="https://via.placeholder.com/150">
+
+<!-- 🌸 UPDATED: username will appear here -->
+<h3 id="displayUser">User 🌸</h3>
+
+<input type="file" id="uploadPic" accept="image/*">
+
+<button onclick="changeProfilePic()">Change Picture</button>
+
+<button onclick="logout()" class="logout-btn">Logout</button>
+
+</div>
+
+<h2>Menu 🌷</h2>
+
+<button onclick="showSection('home')">🏠 Diary</button>
+
+<button onclick="showSection('ayah')">📖 Random Ayah</button>
+
+<button onclick="showSection('surah')">📚 Full Qur'an</button>
+
+<button onclick="showSection('quotes')">🌙 Quotes</button>
+
+<button onclick="showSection('prayer')">🕌 Prayer Times</button>
+
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+<!-- DIARY -->
+<div id="home" class="section active">
+
+<h2>My Cute Diary 💕</h2>
+
+<textarea id="newNote" placeholder="Write your thoughts 🌸"></textarea>
+
+<div class="note-buttons">
+
+<button onclick="addNote()">Add Note</button>
+
+<button onclick="clearAllNotes()">Clear All</button>
+
+</div>
+
+<div id="notesList"></div>
+
+</div>
+
+<!-- RANDOM AYAH -->
+<div id="ayah" class="section">
+
+<h2>Random Quran Ayah 🌸</h2>
+
+<button onclick="loadAyah()">Get Ayah</button>
+
+<div id="ayahBox" class="card"></div>
+
+</div>
+
+<!-- FULL QURAN -->
+<div id="surah" class="section">
+
+<h2>Read Full Qur'an 📚</h2>
+
+<select id="surahSelect"></select>
+
+<button onclick="loadSurah()">Load Surah</button>
+
+<div id="surahBox" class="card"></div>
+
+</div>
+
+<!-- QUOTES -->
+<div id="quotes" class="section">
+
+<h2>Islamic Quotes 🌙</h2>
+
+<button onclick="loadQuote()">New Quote</button>
+
+<div id="quoteBox" class="card"></div>
+
+</div>
+
+<!-- PRAYER -->
+<div id="prayer" class="section">
+
+<h2>Prayer Times 🕌</h2>
+
+<button onclick="getPrayerTimes()">Get Prayer Times</button>
+
+<div id="prayerBox" class="card"></div>
+
+</div>
+
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
